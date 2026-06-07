@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-dotenv==1.2.2
+gradio==6.14.0
+langgraph==1.2.0
+langchain-ollama==1.1.0
+langchain-qdrant==1.1.0
+langchain-text-splitters==1.1.2
+fastembed==0.8.0
+sentence-transformers==5.5.0
+langfuse==4.6.1
+httpx
+numpy
+PyMuPDF
+qdrant-client
+tiktoken==0.13.0

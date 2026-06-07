@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+qdrant_db/
+course_markdown_docs/
+course_parent_store/
+course_demo_parent_store/
+course_demo_uploads/
